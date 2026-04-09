@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background-color: #0d1117; /* Azul escuro GitHub */
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: rgba(13, 17, 23, 0.9);
+}
+
+.header-nav-group, .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-slot {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-item {
+    font-size: 14px;
+    padding: 4px 8px;
+    border: 1px dashed #444; /* Representação do slot */
+}
+
+.search-slot {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #30363d;
+    background-color: #161b22;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-outline-white {
+    border: 1px solid #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* HERO SECTION CENTRALIZADA */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 80vh;
+    padding: 0 20px;
+}
+
+.title-slot {
+    max-width: 900px;
+    margin-bottom: 24px;
+    border: 1px solid #30363d;
+}
+
+.title-slot h1 {
+    font-size: 72px;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+}
+
+.description-slot {
+    max-width: 600px;
+    margin-bottom: 40px;
+    border: 1px solid #30363d;
+}
+
+.description-slot p {
+    font-size: 20px;
+    color: #8b949e;
+    line-height: 1.5;
+}
+
+/* GRUPO DE AÇÕES (INPUT + BOTÕES) */
+.form-actions-group {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.input-group-slot {
+    display: flex;
+    background-color: #f6f8fa;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 48px;
+}
+
+.input-placeholder {
+    color: #6e7781;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    width: 250px;
+}
+
+.btn-green {
+    background-color: #1f883d;
+    color: white;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+.btn-outline-large {
+    border: 1px solid #fff;
+    padding: 0 24px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.floating-up {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 32px;
+    height: 32px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

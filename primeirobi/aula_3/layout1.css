@@ -1,0 +1,148 @@
+/* Reset e Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo-slot {
+    font-size: 24px;
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-item {
+    font-size: 14px;
+    padding: 5px;
+    border-bottom: 1px dashed #aaa;
+}
+
+.btn-blue {
+    background-color: #0061ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    display: flex;
+    flex: 1; /* Ocupa o restante da tela */
+}
+
+/* Lado Esquerdo */
+.hero-text {
+    flex: 1;
+    background-color: #2b2929;
+    color: white;
+    padding: 80px 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.title-slot h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    border-left: 4px solid #0061ff;
+    padding-left: 15px;
+}
+
+.description-slot p {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 500px;
+}
+
+.secondary-link-slot a {
+    color: #f7f7f7;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.cta-button-slot {
+    background-color: #3b82f6;
+    padding: 20px;
+    width: fit-content;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Lado Direito */
+.hero-visual {
+    flex: 1;
+    background-color: #1e1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container-slot {
+    width: 80%;
+    height: 60%;
+    border: 2px dashed #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.interface-mockup {
+    width: 250px;
+    height: 180px;
+    background-color: #fff;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    position: relative;
+}
+
+.signature-box {
+    border: 1px solid #eee;
+    height: 100%;
+    color: #333;
+    font-size: 12px;
+}
+
+.signature-line {
+    margin-top: 40px;
+    border-bottom: 2px solid #000;
+    width: 80%;
+    align-self: center;
+}
+
+.floating-element {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    width: 60px;
+    height: 60px;
+    background-color: #555;
+    border: 3px solid #fff;
+    border-radius: 50%;
+}

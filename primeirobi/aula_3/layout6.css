@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Haas Grot Text', Helvetica, Arial, sans-serif;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    padding: 20px 40px;
+    background: #fff;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-slot {
+    font-weight: bold;
+    font-size: 20px;
+    border: 1px solid #ddd;
+}
+
+.search-bar-slot {
+    flex: 1;
+    max-width: 400px;
+    background-color: #f3f3f4;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #9e9ea7;
+    font-size: 14px;
+}
+
+.main-nav, .user-actions {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-item {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-black {
+    background-color: #0d0c22;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+/* SUB-NAV (FILTROS) */
+.sub-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.tags-group {
+    display: flex;
+    gap: 15px;
+}
+
+.tag-item {
+    font-size: 14px;
+    padding: 8px 12px;
+    color: #6e6d7a;
+}
+
+.tag-item.active {
+    background-color: #f3f3f4;
+    border-radius: 8px;
+    color: #0d0c22;
+}
+
+/* GRID DE CONTEÚDO */
+main {
+    padding: 0 40px;
+}
+
+.grid-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards quebrem para a linha de baixo */
+    gap: 30px;
+    justify-content: center;
+}
+
+.shot-card {
+    flex: 0 1 calc(25% - 30px); /* 4 colunas */
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image-slot {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #eee;
+    border: 1px solid #ddd;
+}
+
+.image-slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.shot-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avatar-slot {
+    width: 24px;
+    height: 24px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.stats {
+    color: #9e9ea7;
+}
